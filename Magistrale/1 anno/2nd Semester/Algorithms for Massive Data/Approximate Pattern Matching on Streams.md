@@ -222,7 +222,7 @@ $$
 >>[!note]-
 >>The notation $\tilde{O}$ hides $poly\log(n)$ factors 
 
-# Improvments
+# Improuvments
 
 The **optimal** solution to the problem is $\tilde{O}(k)$ *space* and $\tilde{O}(\sqrt{k})$ *time* up to $poly\log(n)$ factors
 

@@ -46,7 +46,7 @@ $$
 
 We denote as $(x=y)$ the *binary indicator* taking value $1$ if and only if $x=y$ 
 
-Tehn we have that :
+Then we have that :
 $$
 E[(x_{i}'=y)] = f_{y}/m
 $$
