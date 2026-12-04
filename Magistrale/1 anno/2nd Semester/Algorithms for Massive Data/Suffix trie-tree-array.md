@@ -155,7 +155,7 @@ Than the total number of nodes is $I+L = n + n = 2n \approx O(n)$
 >We get $8\cdot 3.2 \cdot 10^9$ words $\approx 95 GiB$, using $4$ bytes per word
 # Suffix Array
 
-Let's create a table that associates *suffixes* **sorted** *lexicographically* with theyr leaf number : 
+Let's create a table that associates *suffixes* **sorted** *lexicographically* with their leaf number : 
 
 If we read from root to leaf , from left to right we obtain the *suffixes* ordered lexicographically
 
