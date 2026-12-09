@@ -14,7 +14,7 @@ publish: true
 Streaming algorithms have the following features :
 + Maximum *working **space***
 + ***Delay*** per element :
-	How much time the algorithm spends when receiving a new stream element $x_{i}$
+	How much time the algorithm spends when recieving a new stream element $x_{i}$
 + ***Probability*** of obtaining a *correct* solution 
 + **Approximation ration** if the solution is approximated
 
